@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Bellevue Lagoon Bangtao — Консьерж-гид</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-900:#0E241C;--green-800:#123026;--green-700:#1A4034;
+  --ivory:#FBF7EF;--ivory-2:#F3ECDD;--brass:#C79A46;--brass-soft:#E4C888;
+  --clay:#C4795A;--ink:#1E2B24;--ink-soft:#4C5A51;--line:rgba(199,154,70,.28);
+  --card-shadow:0 1px 0 rgba(255,255,255,.04),0 18px 40px -24px rgba(0,0,0,.55);--radius:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--green-900);color:var(--ivory);
+  font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;padding-bottom:96px;overflow-x:hidden}
+.app{max-width:560px;margin:0 auto;position:relative}
+.wrap{margin:0 auto;padding:0 18px}
+
+/* Hero */
+.hero{position:relative;padding:calc(env(safe-area-inset-top) + 14px) 18px 28px;text-align:center;
+  background:radial-gradient(120% 90% at 50% -10%,rgba(199,154,70,.28),transparent 60%),linear-gradient(180deg,rgba(14,36,28,.72),rgba(14,36,28,.94) 55%,var(--green-900) 92%),url('https://cdn.phuket.net/bucket/property/size/1800/1000/2023/01/4770-Studio-001.jpg') center/cover no-repeat;
+  overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--brass),transparent);opacity:.5}
+.wave{position:absolute;opacity:.10;pointer-events:none}
+.wave.tl{top:-30px;left:-40px;width:200px}
+.wave.br{bottom:-40px;right:-50px;width:220px;transform:rotate(180deg)}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass-soft);font-weight:500;margin:0 0 12px;position:relative;z-index:2}
+.hero h1{font-family:"Fraunces",serif;font-weight:500;font-size:2.15rem;line-height:1.06;margin:0;letter-spacing:-.01em;position:relative;z-index:2}
+.hero .tagline{font-family:"Fraunces",serif;font-style:italic;color:var(--brass-soft);font-size:1rem;margin:8px 0 0;position:relative;z-index:2}
+.hero .sub{color:rgba(251,247,239,.82);margin:12px auto 0;max-width:34ch;font-size:.94rem;position:relative;z-index:2}
+.brand{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(251,247,239,.7);position:relative;z-index:2}
+.brand b{color:var(--ivory);letter-spacing:.24em;font-weight:700}
+
+/* Gallery */
+.gallery{display:flex;gap:10px;overflow-x:auto;padding:16px 18px 2px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 auto;height:132px;width:200px;object-fit:cover;border-radius:14px;background:var(--green-700)}
+.gallery .soon{flex:0 0 auto;height:132px;width:200px;border-radius:14px;background:var(--green-700);display:flex;align-items:center;justify-content:center;text-align:center;font-size:.78rem;color:rgba(251,247,239,.55);padding:10px;border:1px dashed var(--line)}
+
+/* Chips */
+.chips{display:flex;gap:9px;overflow-x:auto;padding:14px 18px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:10px 15px;border-radius:999px;
+  background:rgba(199,154,70,.12);border:1px solid var(--line);color:var(--ivory);font-size:.85rem;font-weight:500;text-decoration:none}
+.chip svg{width:15px;height:15px;stroke:var(--brass-soft)}
+
+section{margin-top:26px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
+.sec-num{font-family:"Fraunces",serif;font-size:.9rem;color:var(--brass);font-weight:600;min-width:24px}
+.sec-head h2{font-family:"Fraunces",serif;font-weight:500;font-size:1.32rem;margin:0;letter-spacing:-.01em}
+.sec-intro{color:rgba(251,247,239,.7);font-size:.92rem;margin:-4px 0 10px}
+.sec-intro b{color:var(--ivory)}
+
+.card{background:var(--ivory);color:var(--ink);border-radius:var(--radius);padding:18px;box-shadow:var(--card-shadow)}
+.chapter{display:flex;align-items:center;gap:14px;margin:36px 4px 4px}
+.chapter span{font-family:"Fraunces",serif;font-style:italic;color:var(--brass-soft);font-size:1.18rem;white-space:nowrap}
+.chapter::before,.chapter::after{content:"";flex:1;height:1px;background:var(--line)}
+
+.findus-card{background:var(--ivory);color:var(--ink);border-radius:var(--radius);padding:20px 18px;box-shadow:var(--card-shadow);text-align:center}
+.fu-name{font-family:"Fraunces",serif;font-size:1.2rem;font-weight:500}
+.fu-addr{font-size:.88rem;color:var(--ink-soft);margin:6px auto 14px;line-height:1.5;max-width:34ch}
+.fu-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--green-800);color:var(--ivory);font-weight:600;font-size:.92rem;padding:12px 22px;border-radius:12px}
+
+/* Price list */
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(30,43,36,.14)}
+.price-row:last-child{border-bottom:none}
+.price-row .name{font-weight:500;color:var(--ink)}
+.price-row .name small{display:block;font-weight:400;color:var(--ink-soft);font-size:.78rem;margin-top:2px}
+.price-row .amt{flex:0 0 auto;font-weight:700;color:var(--green-800);white-space:nowrap}
+.price-note{font-size:.82rem;color:var(--ink-soft);margin:12px 0 0}
+
+/* Services */
+.svc{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ivory);color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:var(--card-shadow);margin-bottom:9px}
+.svc .info{min-width:0}.svc .info .t{font-weight:600}
+.svc .info .p{font-size:.85rem;color:var(--green-800);font-weight:600;margin-top:3px}
+.svc .info .p .cond{color:var(--ink-soft);font-weight:400}
+.svc-ic{width:44px;height:44px;border-radius:11px;flex:0 0 auto;background:var(--ivory-2);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.book{flex:0 0 auto;text-decoration:none;background:var(--green-800);color:var(--ivory);font-size:.82rem;font-weight:500;padding:10px 14px;border-radius:11px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.book svg{width:14px;height:14px}
+
+/* Nearby cards */
+.nb-place{background:var(--ivory);color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--card-shadow);margin-bottom:11px}
+.nb-pad{padding:14px 16px}
+.nb-photo{width:100%;height:184px;object-fit:cover;object-position:center;display:block;background:linear-gradient(135deg,var(--green-700),var(--green-800))}
+.nb-photo.noimg{height:104px;display:flex;align-items:center;justify-content:center;font-size:2.6rem}
+.nb-tag{display:inline-block;margin-left:8px;font-size:.68rem;font-weight:700;color:#7a5b12;background:var(--brass-soft);padding:2px 7px;border-radius:6px;vertical-align:middle;white-space:nowrap}
+.nb-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.nb-top .t{font-weight:600;font-family:"Fraunces",serif;font-size:1.05rem}
+.nb-top .dist{flex:0 0 auto;font-size:.72rem;color:var(--green-800);font-weight:600;background:var(--ivory-2);padding:4px 8px;border-radius:8px;white-space:nowrap}
+.nb-note{font-size:.87rem;color:var(--ink-soft);margin-top:5px;line-height:1.45}
+.nb-actions{display:flex;gap:8px;margin-top:12px}
+.nb-btn{text-decoration:none;font-size:.8rem;font-weight:600;padding:9px 13px;border-radius:10px;display:inline-flex;align-items:center;gap:6px}
+.nb-btn svg{width:13px;height:13px}
+.nb-btn.maps{background:var(--ivory-2);color:var(--green-800)}
+
+/* Photo-header cards for price sections */
+.ph-card{background:var(--ivory);border-radius:var(--radius);overflow:hidden;box-shadow:var(--card-shadow)}
+.ph-card img{width:100%;height:160px;object-fit:cover;display:block}
+.ph-card .card{border-radius:0;box-shadow:none}
+
+/* Service row thumbnails */
+.svc-thumb{width:46px;height:46px;border-radius:11px;object-fit:cover;flex:0 0 auto;background:var(--ivory-2)}
+
+/* Payment / exchange */
+.pay-card{background:var(--ivory);color:var(--ink);border-radius:var(--radius);padding:20px;box-shadow:var(--card-shadow)}
+.pay-row{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px dashed rgba(30,43,36,.14)}
+.pay-row:last-child{border-bottom:none}
+.pay-ic{width:44px;height:44px;border-radius:11px;flex:0 0 auto;background:var(--ivory-2);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.pay-info{flex:1;min-width:0}
+.pay-info .t{font-weight:600}
+.pay-info .d{font-size:.85rem;color:var(--ink-soft);margin-top:2px;line-height:1.4}
+.pay-btn{flex:0 0 auto;text-decoration:none;background:var(--green-800);color:var(--ivory);font-size:.82rem;font-weight:600;padding:10px 14px;border-radius:11px;white-space:nowrap}
+.pay-note{font-size:.78rem;color:var(--ink-soft);margin:14px 0 0;line-height:1.4}
+
+/* Photo album banner */
+.album-card{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,var(--brass),var(--brass-soft));color:#2A2010;border-radius:16px;padding:16px 18px;text-decoration:none;box-shadow:var(--card-shadow)}
+.album-card .ic{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:rgba(42,32,16,.12);display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.album-card .t{font-family:"Fraunces",serif;font-weight:600;font-size:1.02rem}
+.album-card .d{font-size:.82rem;margin-top:2px;opacity:.85}
+.album-card .go{margin-left:auto;flex:0 0 auto}
+
+/* Contacts */
+.contact{display:flex;align-items:center;gap:14px;background:var(--ivory);color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:var(--card-shadow);margin-bottom:9px;text-decoration:none}
+.contact .av{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:var(--green-800);color:var(--brass-soft);display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-size:1.2rem;font-weight:600}
+.contact .who{flex:1;min-width:0}.contact .who .n{font-weight:600}
+.contact .who .r{font-size:.82rem;color:var(--ink-soft)}
+.contact .go{flex:0 0 auto;color:var(--green-800)}
+
+.cat-title{display:flex;align-items:center;gap:9px;margin:20px 0 10px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-soft);font-weight:500}
+.cat-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+footer{text-align:center;padding:32px 18px 16px;color:rgba(251,247,239,.5);font-size:.8rem}
+footer .lg{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--brass-soft);font-weight:500;margin-bottom:6px}
+.foot-sub{margin-top:10px;color:rgba(251,247,239,.6);font-size:.82rem;line-height:1.5}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(env(safe-area-inset-bottom) + 10px);background:linear-gradient(180deg,rgba(14,36,28,0),var(--green-900) 40%);display:flex;justify-content:center}
+.dock a{flex:1;max-width:524px;text-decoration:none;background:#25D366;color:#062611;font-weight:700;font-size:1rem;padding:15px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
+
+@media (min-width:640px){
+  body{background:radial-gradient(130% 90% at 50% -10%,#0d201a,#06110d 70%);padding-top:28px}
+  .app{border:1px solid rgba(199,154,70,.16);border-radius:26px;overflow:hidden;background:var(--green-900);
+       box-shadow:0 44px 130px -50px rgba(0,0,0,.8),0 0 0 8px rgba(0,0,0,.15)}
+  .dock{left:50%;right:auto;transform:translateX(-50%);width:560px;max-width:calc(100% - 24px);background:none;padding-bottom:28px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+<header class="hero">
+  <p class="eyebrow">Добро пожаловать</p>
+  <h1>Bellevue Lagoon Bangtao</h1>
+  <p class="tagline">Личный консьерж на весь срок пребывания</p>
+  <p class="sub">Трансферы, яхты, вертолётные туры, рестораны, цветы, кейтеринг и подбор недвижимости — всё в одном окне.</p>
+  <div class="brand"><span>Консьерж-сервис</span> <b>PHUKET CONCIERGE</b></div>
+</header>
+
+<div class="gallery">
+  <img src="https://cdn.phuket.net/bucket/property/size/1800/1000/2023/01/4770-Studio-001.jpg" alt="Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+  <img src="https://cdn.phuket.net/bucket/property/size/1800/1000/2023/01/4770-Studio-002.jpg" alt="Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+  <img src="https://cdn.phuket.net/bucket/property/size/1800/1000/2023/01/4770-Studio-003.jpg" alt="Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+  <img src="https://cdn.phuket.net/bucket/property/size/1800/1000/2023/01/4770-Studio-004.jpg" alt="Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+  <img src="https://media.homeinphuket.com/size/1137/637/property/project/images/1/292/6fe4ed291292c873657c8d0b45c3456cd75c5370.jpg" alt="Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+</div>
+
+<div class="wrap" style="margin-top:14px">
+  <a class="album-card" href="https://elenaili.com/disk/bellevue-lagoon-411-pp6qpv" target="_blank" rel="noopener">
+    <div class="ic">📸</div>
+    <div><div class="t">Все фото апартамента 411</div><div class="d">Полный альбом — открыть в новой вкладке</div></div>
+    <svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+  </a>
+</div>
+
+<nav class="chips" aria-label="Быстрые ссылки">
+  <a class="chip" href="#services"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7l-8-4-8 4 8 4 8-4z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg><span>Услуги</span></a>
+  <a class="chip" href="#transport"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="9" rx="2"/><path d="M7 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M7 18v2M17 18v2"/></svg><span>Транспорт</span></a>
+  <a class="chip" href="#yachts"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l1-8h12l1 8M11 10V4h2v6"/></svg><span>Яхты</span></a>
+  <a class="chip" href="#cafes"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg><span>Кафе</span></a>
+  <a class="chip" href="#grocery"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span>Продукты</span></a>
+  <a class="chip" href="#payment"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>Оплата</span></a>
+</nav>
+
+<div class="wrap">
+  <div class="chapter"><span>О локации</span></div>
+
+  <section id="findus">
+    <div class="findus-card">
+      <div class="fu-name">Bellevue Lagoon</div>
+      <div class="fu-addr">42 Choeng Thale, Thalang District, Phuket 83110 — район Лагуны, 5 минут до пляжа Банг Тао</div>
+      <a class="fu-btn" href="https://www.google.com/maps/search/?api=1&query=Bellevue+Lagoon+Bang+Tao+Phuket" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Открыть в Картах</span></a>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Недвижимость</span></div>
+
+  <section id="realty">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Подбор виллы или апартаментов</h2></div>
+    <div class="ph-card">
+      <img src="https://media.homeinphuket.com/size/1137/637/property/project/images/1/292/ed62564570a4d7fd3f3703e630711ed7839b7569.jpg" alt="Апартаменты Bellevue Lagoon" loading="lazy" onerror="this.style.display='none'">
+      <div class="card">
+        <div class="price-row">
+          <div class="name">Аренда виллы под ключ<small>Подбор под бюджет, показ, заселение — без комиссии для гостя</small></div>
+          <div class="amt">$20,000–125,000 / мес</div>
+        </div>
+        <p class="price-note">Присылаем подборку вариантов на Бангтао и в районе Лагуны в течение суток после запроса.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Трансфер и транспорт</span></div>
+
+  <section id="transport">
+    <div class="sec-head"><span class="sec-num">02</span><h2>VIP-встреча в аэропорту</h2></div>
+    <div class="card">
+      <div class="price-row">
+        <div class="name">VIP-встреча + Fast Track<small>Приоритетный проход паспортного контроля, сопровождение до машины</small></div>
+        <div class="amt">2 600 ฿</div>
+      </div>
+    </div>
+
+    <div class="cat-title">Трансфер / аренда авто</div>
+    <p class="sec-intro">Пример: трансфер из аэропорта на Бангтао</p>
+    <div class="ph-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2018-2023%20Toyota%20Alphard%20X.jpg?width=1000" alt="Toyota Alphard" loading="lazy" onerror="this.style.display='none'">
+      <div class="card">
+        <div class="price-row"><div class="name">Toyota Commuter<small>минивэн, 9 мест</small></div><div class="amt">1 600 ฿</div></div>
+        <div class="price-row"><div class="name">Toyota Corolla</div><div class="amt">1 600 ฿</div></div>
+        <div class="price-row"><div class="name">Toyota Camry</div><div class="amt">2 500 ฿</div></div>
+        <div class="price-row"><div class="name">Toyota Alphard<small>5 мест</small></div><div class="amt">4 000 ฿</div></div>
+        <div class="price-row"><div class="name">Mercedes-Benz S-класс</div><div class="amt">5 000 ฿</div></div>
+        <div class="price-row"><div class="name">Toyota Vellfire New<small>5 мест</small></div><div class="amt">5 500 ฿</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter"><span>На воде и в небе</span></div>
+
+  <section id="yachts">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Чартер яхт и катамаранов</h2></div>
+    <p class="sec-intro">Программа Full Day — 8 часов</p>
+    <div class="ph-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20M%20yacht.jpg?width=1000" alt="Моторная яхта" loading="lazy" onerror="this.style.display='none'">
+      <div class="card">
+        <div class="price-row"><div class="name">Парусно-моторный катамаран</div><div class="amt">31 900–35 900 ฿</div></div>
+        <div class="price-row"><div class="name">Моторный катамаран</div><div class="amt">44 900–119 000 ฿</div></div>
+        <div class="price-row"><div class="name">Моторная яхта</div><div class="amt">60 000–1 490 000 ฿</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="heli">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Вертолётные туры</h2></div>
+    <div class="ph-card">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microflite%20(VH-WVV)%20Airbus%20Helicopters%20EC130%20T2%20at%20Wagga%20Wagga%20Airport%201.jpg?width=1000" alt="Вертолёт Airbus" loading="lazy" onerror="this.style.display='none'">
+      <div class="card">
+        <div class="price-row">
+          <div class="name">Вертолёт Airbus<small>Полёт над Пхукетом, 40 минут</small></div>
+          <div class="amt">59 900 ฿</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Дополнительные услуги</span></div>
+
+  <section id="services">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Организация и события</h2></div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://imenvillephuket.com/images/main.webp" alt="Бронь ресторанов" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🍽️';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Бронь ресторанов</span></div>
+        <p class="nb-note">Столики в лучших местах Бангтао и Лагуны без очередей и переплат.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Комиссия от партнёров</div><div class="amt">для гостя бесплатно</div></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Birthday%20party%20decoration.jpg?width=1200" alt="Корпоративы и дни рождения" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🎉';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Корпоративы и дни рождения</span></div>
+        <p class="nb-note">Локация, декор, кейтеринг, шоу-программа — организация мероприятия под ключ.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Организация под ключ</div><div class="amt">цена по запросу</div></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20beach%20couple%20(Unsplash).jpg?width=1200" alt="Предложение руки и сердца" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='💍';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Предложение руки и сердца</span></div>
+        <p class="nb-note">Локация на закате, декор, фотограф и музыканты — сделаем момент незабываемым.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Локация, декор, фотограф</div><div class="amt">цена по запросу</div></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chompey%20Flower%20Bouquet.jpg?width=1200" alt="Цветы с доставкой" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='💐';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Цветы с доставкой</span></div>
+        <p class="nb-note">В т.ч. большие букеты и композиции — доставим точно ко времени.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Доставка по Бангтао</div><div class="amt">от 5 000 ฿</div></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wedding%20catering.jpg?width=1200" alt="Кейтеринг" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🍾';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Кейтеринг</span></div>
+        <p class="nb-note">Выездное обслуживание на виллу: фуршет, барбекю, шеф-меню — под любой формат события.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Выездное обслуживание</div><div class="amt">цена по запросу</div></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ruffit%20Dog%20Carrier.jpg?width=1200" alt="Провоз домашних животных" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🐾';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Провоз домашних животных в Таиланд</span></div>
+        <p class="nb-note">Оформление документов и кейс на 1 животное — полное сопровождение перелёта.</p>
+        <div class="price-row" style="padding-top:10px"><div class="name">Кейс на 1 животное</div><div class="amt">цена по запросу</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Рядом с вами</span></div>
+
+  <section id="cafes">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Кафе и рестораны</h2></div>
+    <p class="sec-intro">Наша подборка мест в 5–10 минутах от Bellevue Lagoon, район Boat Avenue / Cherngtalay</p>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://imenvillephuket.com/images/main.webp" alt="Im En Ville" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🍽️';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Im En Ville<span class="nb-tag">Всё-в-одном</span></span><span class="dist">~7 мин</span></div>
+        <p class="nb-note">Тайская и европейская кухня, отличный кофе и коктейли, работает с завтрака до полуночи — универсальный вариант на любое время дня.</p>
+        <div class="nb-actions"><a class="nb-btn maps" href="https://www.google.com/maps/search/?api=1&query=Im+En+Ville+Phuket+Boat+Avenue" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Маршрут</a></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://phuket-insider.com/wp-content/uploads/2024/10/r2pgydjvjprp1whzkdq6bhrlalcbsmse.jpg" alt="Bartels Craft Bread & Coffee" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='☕';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Bartels Craft Bread &amp; Coffee<span class="nb-tag">Завтраки</span></span><span class="dist">~7 мин</span></div>
+        <p class="nb-note">Домашний хлеб на закваске, сэндвичи, свежевыжатые соки и отличный кофе — уютное место для завтрака или лёгкого обеда.</p>
+        <div class="nb-actions"><a class="nb-btn maps" href="https://www.google.com/maps/search/?api=1&query=Bartels+Bang+Tao+Boat+Avenue+Phuket" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Маршрут</a></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://phuket-insider.com/wp-content/uploads/2024/09/photo_2024-09-01_18-36-08.jpg" alt="Luca Cini" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🍝';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Luca Cini<span class="nb-tag">Ужин</span></span><span class="dist">~7 мин</span></div>
+        <p class="nb-note">Итальянская траттория от сомелье из Рима: аутентичная кухня и продуманная винная карта — для романтичного ужина.</p>
+        <div class="nb-actions"><a class="nb-btn maps" href="https://www.google.com/maps/search/?api=1&query=Luca+Cini+Boat+Avenue+Phuket" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Маршрут</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="grocery">
+    <div class="sec-head"><span class="sec-num">07</span><h2>Продукты рядом</h2></div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://content.phuket101.net/wp-content/uploads/20190104204837/villa-market-boat-avenue.jpg" alt="Villa Market Boat Avenue" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🛒';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Villa Market<span class="nb-tag">Премиум</span></span><span class="dist">~6 мин</span></div>
+        <p class="nb-note">Boat Avenue. Лучший супермаркет района: импортные продукты, вино, свежая рыба и мясо, готовая еда навынос.</p>
+        <div class="nb-actions"><a class="nb-btn maps" href="https://www.google.com/maps/search/?api=1&query=Villa+Market+Boat+Avenue+Phuket" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Маршрут</a></div>
+      </div>
+    </div>
+
+    <div class="nb-place">
+      <img class="nb-photo" src="https://cdn.phuket.net/bucket/directory/size/600/400/2019/03/414.jpg" alt="Lotus's Market Cherngtalay" loading="lazy" onerror="var d=document.createElement('div');d.className='nb-photo noimg';d.textContent='🥬';this.replaceWith(d)">
+      <div class="nb-pad">
+        <div class="nb-top"><span class="t">Lotus's Go Fresh<span class="nb-tag">Локальный</span></span><span class="dist">~5 мин</span></div>
+        <p class="nb-note">Cherngtalay. Удобно для повседневных покупок: свежие фрукты, овощи, бытовая химия, доступные цены.</p>
+        <div class="nb-actions"><a class="nb-btn maps" href="https://www.google.com/maps/search/?api=1&query=Lotus%27s+Go+Fresh+Cherngtalay+Phuket" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Маршрут</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Оплата</span></div>
+
+  <section id="payment">
+    <div class="sec-head"><span class="sec-num">08</span><h2>Оплата и обмен валют</h2></div>
+    <div class="pay-card">
+      <div class="pay-row">
+        <div class="pay-ic">💳</div>
+        <div class="pay-info"><div class="t">Оплата в рублях (₽)</div><div class="d">Туры, продления проживания, брони ресторанов и любые другие услуги — картой РФ, без комиссии за конвертацию</div></div>
+        <a class="pay-btn" href="https://arbipay.online/?customer=3e9416d9-2de6-447e-9287-5b8386488b3b" target="_blank" rel="noopener">Оплатить</a>
+      </div>
+      <div class="pay-row">
+        <div class="pay-ic">💱</div>
+        <div class="pay-info"><div class="t">Обмен валют</div><div class="d">₽ / $ / € в THB по выгодному курсу — через тот же сервис</div></div>
+        <a class="pay-btn" href="https://arbipay.online/?customer=3e9416d9-2de6-447e-9287-5b8386488b3b" target="_blank" rel="noopener">Открыть</a>
+      </div>
+      <p class="pay-note">Ссылка персональная — привязана к вашему консьерж-профилю. Если нужна помощь с оплатой, просто напишите нам в WhatsApp.</p>
+    </div>
+  </section>
+
+  <div class="chapter"><span>Связь с нами</span></div>
+
+  <section id="contacts">
+    <div class="sec-head"><h2>Контакт консьержа</h2></div>
+    <a class="contact" href="https://wa.me/6281215997073" target="_blank" rel="noopener">
+      <div class="av">PC</div>
+      <div class="who"><div class="n">Phuket Concierge</div><div class="r">WhatsApp: +66 81 215 997073</div></div>
+      <svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+    </a>
+  </section>
+</div>
+
+<footer>
+  <div class="lg">Bellevue Lagoon · Bangtao</div>
+  <div class="foot-sub">Персональный консьерж-гид составлен специально для гостей Bellevue Lagoon.<br>Пишите в любое время — поможем организовать всё необходимое.</div>
+</footer>
+
+</div>
+
+<div class="dock">
+  <a href="https://wa.me/6281215997073" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.11a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.19-.31a8.2 8.2 0 0 1-1.26-4.34c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.26 8.19z"/></svg>
+    Написать консьержу в WhatsApp
+  </a>
+</div>
+
+</body>
+</html>
